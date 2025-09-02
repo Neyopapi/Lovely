@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Ass</title>
+    <link rel="stylesheet" href="formass.css">
+    <link rel="stylesheet" href="css/brands.css">
+    <link rel="stylesheet" href="css/fontawesome.css">
+    <link rel="stylesheet" href="css/solid.css">
+</head>
+<body> 
+    <h1>WIZARD SPIRITUAL SHOP</h1>  
+
+    <div class="main">
+        <form class="profile">
+            <h2>New User</h2>  
+
+            <p id="errorMessage"></p>
+
+            <p>Create a new account to get started and enjoy <span>seamless access to our Store.</span> </p>
+
+            <div class="inputs">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" name="username" id="username" placeholder="Username" required>
+            </div>
+
+            <div class="inputs">  
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" name="email" id="email" placeholder="Email address" required>
+            </div>
+
+            <div class="inputs">   
+                <i class="fas fa-calendar-alt"></i>
+                <input type="date" name="dateofbirth" id="dob" placeholder="Date of Birth"  required>
+            </div> 
+
+            <div class="inputs">
+                <i class="fas fa-lock"></i>
+                <input type="password" placeholder="Password" required>
+            </div>
+
+            <div class="inputs">
+                <i class="fas fa-lock"></i>
+                <input type="password" name="confirmPassword" id="confirmPassword" placeholder="Confirm Password" required>
+            </div>
+
+            <button class="btn">Sign Up</button>
+
+            <p class="text">Already have an account? <span class="text2">Sign in here</span></p>
+        </form>     
+    </div>
+    
+    <script src="formass3.js"></script>                         
+</body>
+</html>

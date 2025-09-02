@@ -1,0 +1,251 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    display: flex;
+}
+
+.first {
+    color: white;
+    border-right: 1px solid gray;
+    width: 245px;
+    padding: 30px;
+}
+
+.name {
+    font-style: italic;
+    font-weight: lighter;
+}
+
+.one {
+    margin-top: 36px;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.fa-home, .fa-search, .fa-compass, .fa-video, .fa-heart, .fa-square-plus, .fa-circle-user, .fa-bars, .fa-gears {
+    font-size: 20px;
+}
+
+.second {
+    border-right: 1px solid gray;
+    width: 650px;
+    position: relative;
+}
+
+.top {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    padding: 5px;
+    gap: 20px;
+    border-bottom: 1px solid red;
+    height: 130px;
+    width: 650px;
+    padding-left: 30px;
+}
+
+.story-ring {
+  width: 100px;       /* Outer circle size */
+  height: 100px;
+  padding: 2px;       /* Thickness of rainbow ring */
+  border-radius: 50%;
+  background: conic-gradient(
+    #feda75,
+    #fa7e1e,
+    #d62976,
+    #962fbf,
+    #4f5bd5
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.story-ring img {
+  width: 93px;        /* Inner image size (slightly smaller than wrapper) */
+  height: 93px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.story-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: 100px; /* matches ring size */
+}
+
+.story-name {
+  color: white;
+  font-size: 12px;
+  font-family: Arial, sans-serif;
+  max-width: 80px;            /* smaller than ring for perfect centering */
+  text-align: center;         /* center text & ellipsis */
+  white-space: nowrap;        /* keep on one line */
+  overflow: hidden;           /* hide extra text */
+  text-overflow: ellipsis;    /* show "..." */
+}
+
+/* feed container — sits below .top */
+.feed {
+  margin-top: 150px;         /* clears the absolute .top area (adjust if you change .top height) */
+  padding: 10px 30px;
+}
+
+/* the post box */
+.post {
+  width: 580px;              /* fits inside your .second (650px) */
+  color: white;
+  margin-bottom: 28px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* header: avatar + username */
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;                 /* space between avatar and username */
+  padding: 8px 0;
+}
+
+.post-avatar img{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;        /* circle avatar */
+  object-fit: cover;
+}
+
+/* username and location */
+.post-user .username {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.post-user .location {
+  font-size: 12px;
+  color: #b3b3b3;            /* lighter grey for location */
+}
+
+/* tiny menu at right */
+.post-menu{
+  margin-left: auto;
+  background: transparent;
+  border: none;
+  color: #b3b3b3;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* media (image) box */
+.post-media {
+  width: 100%;
+  background: #111;          /* fallback bg while image loads */
+  margin-top: 8px;
+  position: relative;        /* for overlay heart animation */
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.post-media img {
+  width: 100%;
+  height: auto;
+  display:block;
+  object-fit: cover;         /* cover ensures the image fills the area */
+}
+
+/* action icons row */
+.post-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 4px;
+}
+
+.icon-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  padding: 6px;
+}
+
+/* push save/bookmark to the right */
+.spacer {
+  flex: 1;
+}
+
+/* when liked we will color heart */
+.like-btn .fa-heart {
+  transition: color .18s ease, transform .2s ease;
+}
+
+/* like count and caption */
+.like-count {
+  font-weight: 600;
+  padding: 4px 0;
+}
+
+.caption {
+  color: #e6e6e6;
+  padding-bottom: 8px;
+}
+
+/* comment input area */
+.add-comment {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding-top: 8px;
+}
+
+.comment-input {
+  flex: 1;
+  padding: 8px 10px;
+  background: transparent;
+  border: 1px solid #2a2a2a;
+  color: white;
+  border-radius: 6px;
+}
+
+.post-comment-btn {background: transparent;
+  border: none;
+  color: #3897f0;            /* blue post button */
+  cursor: pointer;
+}
+
+/* big heart animation for double-click */
+.big-heart {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%,-50%) scale(0.1);
+  font-size: 120px;
+  color: rgba(237,73,86,0.95); /* instagram red */
+  opacity: 0;
+  transition: transform .35s cubic-bezier(.2,.9,.2,1), opacity .35s;
+  pointer-events: none;
+}
+
+.big-heart.show {
+  opacity: 1;
+  transform: translate(-50%,-50%) scale(1);
+}
+
+/* small responsive tweak */
+@media (max-width: 700px) {
+  .post { width: calc(100% - 40px); }
+  .feed { margin-top: 140px; padding: 10px; }
+}

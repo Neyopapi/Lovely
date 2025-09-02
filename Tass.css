@@ -1,0 +1,267 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: gainsboro;
+}
+
+.top {
+    display: flex;
+    padding: 10px 20px;
+    background-color: rgb(206, 71, 134);
+    align-items: center;
+    gap: 5px;
+    justify-content: space-between;
+}
+
+.heading {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.heading:hover {
+    cursor: pointer;
+    /*color: gold;*/
+}
+
+.firstlinks a, .secondlinks a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    margin: 0 10px;
+}
+
+.firstlinks a:hover, .secondlinks a:hover {
+    color: gold;
+}
+
+.search-container {
+    display: flex;
+    flex: 1;
+    max-width: 500px;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.search-container input[type = "search"] {
+    flex: 1; 
+    padding: 8px 15px;
+    outline: none;
+    border: none;
+    font-size: 13px;
+}
+
+.search-container i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background-color: orange;
+    padding: 6px 12px;
+}
+
+.secondlinks {
+    align-items: center;
+    display: flex;
+    gap: 20px;
+}
+
+.button-container {
+    border: none;
+    background-color: green;
+    color: white;
+    padding: 10px 20px; 
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.button-container:hover {
+    opacity: 0.85;
+}
+
+.span-cart {
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-weight: bold;
+    color: green;
+    background-color: white;
+}
+
+.main {
+    display: flex;
+    flex-wrap: wrap;
+    /*border: 1px solid red;*/
+    padding: 15px 35px 30px 50px; /*5px 10px*/
+    gap: 35px;  
+    /*flex: 1;*/
+    /*height: 1000px;*/
+}
+
+.mainfirst:hover {
+    cursor: pointer;
+}
+
+.mainfirst {
+    /*border: 1px solid yellow;*/
+    padding: 10px 20px 20px 0px;
+    background-color: white;
+}
+
+.one {
+    display: flex;
+    /*border: 1px solid black;*/
+}
+
+.logo {
+    height: 23px;
+    object-fit: cover;
+    width: 140px;
+    border-radius: 0px 10px 10px 0px;
+    border: none;
+    position: absolute;
+    z-index: 1;
+}
+
+.phonepic {
+    height: 300px;
+    margin-top: -7px;
+}
+
+.icon {
+    color: white;
+    background-color: grey;
+    height: 10px;
+    padding: 10px 5px;
+    border-radius: 50%;
+    opacity: 0.5;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    margin-left: -15px;
+}
+
+.two {
+    /*border: 1px solid brown;*/
+    padding-left: 15px;
+}
+
+.phonetext {
+    font-weight: 550;
+    font-family: Arial;
+    line-height: 20px;
+}
+
+.text2 {
+    display: block;
+}
+
+.three {
+    /*border: 1px solid orange;*/
+    border-top: 1px solid gainsboro;
+    border-bottom: 1px solid gainsboro;
+    margin-top: 10px;  
+    padding-top: 5px;
+    padding-bottom: 15px; 
+    margin-left: 15px;   
+}  
+
+.price {
+    font-weight: bold;
+    font-size: 22px;
+    font-family: Arial;
+}
+
+.price2 {
+    font-weight:lighter ;
+    color: grey;
+    text-decoration: line-through;
+    font-size: 13px;
+    padding-left: 42px;
+}
+
+.rate {
+    background-color: pink;
+    color: rgb(206, 71, 134);
+    display: flex;
+    align-items: center;
+    width: 35px;
+    border-radius: 8px;
+    padding: 5px;
+    font-size: 10px;
+    font-weight: bold;
+    font-family: Arial;
+    margin-top: 5px;
+}
+
+.rate1 {
+    color: rgb(206, 71, 134);
+    border-radius: 8px;
+    padding: 5px;
+    font-size: 12px; 
+    font-weight: bold;
+    font-family: Arial;
+    margin-top: 5px;
+}
+
+.four {
+    /*border: 1px solid green;*/
+    padding-top: 12px;   
+    padding-left: 15px;              
+}
+
+.deliverytext {
+    color: rgb(206, 71, 134);
+    font-family: Arial;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.saletext {
+    font-family: Arial;
+    font-size: 11px;
+    color: grey;
+    padding-top: 10px;
+}
+
+.saletext2 {
+    color: rgb(54, 54, 104);
+    padding-left: 2px;
+    font-weight: bold;
+}
+
+.star-rating::after {
+  content: "★★★★★";
+  color: transparent;
+  background: linear-gradient(90deg, yellow var(--rating-percent), grey var(--rating-percent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  font-size: 20px;
+}  
+
+.cartbox {
+    margin-top: 7px;
+    border: 1px solid rgb(206, 71, 134);
+    color: rgb(206, 71, 134);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    font-weight: bold;
+    font-family: Arial;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.cartbox:hover {
+    background-color: rgb(223, 34, 122);
+    color: white;
+}

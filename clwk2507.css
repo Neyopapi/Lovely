@@ -1,0 +1,20 @@
+
+table{
+    width: 1000px;
+    border: 2px solid black;
+}
+thead{
+    background-color: cyan;
+    /* color: rgb(25, 24, 24); */
+}
+.box{
+    width: 300px;
+    height: 200px;
+    background-color: black;
+    padding: 20px;
+    color: aquamarine;
+}
+.light{
+    background-color: blueviolet;
+    color: gray;
+}

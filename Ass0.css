@@ -1,0 +1,24 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.who{
+    background-color: aquamarine;
+}
+.me{
+    width: 50%;
+    height: 300px;
+    margin-top: 30px;
+    background-color: rgb(198, 183, 183);
+    padding: 5px;
+}
+/* .me img{
+    width: 50%;
+    height: 60%;
+} */
+.who{
+    display: flex;
+    justify-content: space-around;
+}
